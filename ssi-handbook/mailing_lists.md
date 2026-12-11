@@ -72,7 +72,7 @@
    </td>
   </tr>
   <tr>
-   <td>Ssi-advisory board
+   <td>irs-ad-board
    </td>
    <td>Kirsty
    </td>
@@ -82,7 +82,7 @@
    </td>
   </tr>
   <tr>
-   <td>ssi-fellows-management
+   <td>irs-fellows-management
    </td>
    <td>Shoaib
    </td>
@@ -92,7 +92,7 @@
    </td>
   </tr>
   <tr>
-   <td>ssi-fellows -all
+   <td>irs-fellows -all
    </td>
    <td>Shoaib
    </td>
@@ -102,7 +102,7 @@
    </td>
   </tr>
   <tr>
-   <td>ssi-research
+   <td>irs-research
    </td>
    <td>Caroline, Simon
    </td>
@@ -112,7 +112,7 @@
    </td>
   </tr>
   <tr>
-   <td>ssi-training
+   <td>irs-training
    </td>
    <td>Aleks
    </td>
@@ -122,7 +122,7 @@
    </td>
   </tr>
   <tr>
-   <td>ssi-directorate
+   <td>irs-directorate
    </td>
    <td>Neil, Selina
    </td>
@@ -132,7 +132,7 @@
    </td>
   </tr>
   <tr>
-   <td>Ssi-project-managers
+   <td>irs-project-managers
    </td>
    <td>Selina
    </td>
@@ -142,7 +142,7 @@
    </td>
   </tr>
   <tr>
-   <td>ssi-staff
+   <td>irs-staff
 <p>
 Email: <a href="mailto:staff@software.ac.uk">staff@software.ac.uk</a>  
    </td>
