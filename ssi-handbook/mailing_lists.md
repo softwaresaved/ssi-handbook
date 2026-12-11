@@ -59,9 +59,9 @@
    </td>
    <td>Sohail Sukhiani
    </td>
-   <td>11/12/2026
+   <td>11 December 2026
    </td>
-   <td>Changed the word SSI to Institute in the first part of mailings lists
+   <td>Changed the word from SSI to IRS in the first part of mailings list
    </td>
   </tr>
   <tr>
