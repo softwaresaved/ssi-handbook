@@ -154,7 +154,7 @@ Email: <a href="mailto:staff@software.ac.uk">staff@software.ac.uk</a>
    </td>
   </tr>
   <tr>
-   <td>ssi-info
+   <td>irs-info
    </td>
    <td>Selina, Kirsty, Giacomo
    </td>
@@ -164,7 +164,7 @@ Email: <a href="mailto:staff@software.ac.uk">staff@software.ac.uk</a>
    </td>
   </tr>
   <tr>
-   <td>ssi-grants
+   <td>irs-grants
    </td>
    <td>Neil, Selina, Giacomo, Anna
    </td>
