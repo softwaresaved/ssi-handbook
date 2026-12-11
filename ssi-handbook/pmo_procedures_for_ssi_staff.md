@@ -38,6 +38,7 @@ Documentation for the PMO staff is detailed on the Finance Sharepoint site (emai
   - [2.4 Sponsorship of an SSI event by an external organisation](#24-sponsorship-of-an-ssi-event-by-an-external-organization)  
   - [2.5 Booking and paying for a venue / catering (on behalf of SSI Staff)](#25-booking-and-paying-for-a-venue--catering-on-behalf-of-ssi-staff)  
   - [2.6 Other Purchases (on behalf of SSI Staff)](#26-other-purchases-on-behalf-of-ssi-staff)
+  - 2.7 Institute Awarded Grants
 
 
 
