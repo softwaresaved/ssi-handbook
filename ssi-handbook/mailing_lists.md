@@ -54,6 +54,17 @@
    <td>Updated mention of Institute
    </td>
   </tr>
+  <tr>
+   <td>V1.4
+   </td>
+   <td>Sohail Sukhiani
+   </td>
+   <td>11/12/2026
+   </td>
+   <td>Changed the word SSI to Institute in the first part of mailings lists
+   </td>
+  </tr>
+  <tr>
 </table>
 
 
